@@ -161,8 +161,8 @@ Postgres ตรวจกติกา UPDATE ด้วยเสมอ แม้�
 ## โครงสร้าง
 
 Next.js App Router + React + TypeScript strict, `output: 'export'`
-ขึ้น GitHub Pages ด้วย GitHub Actions (deploy เมื่อ push เข้า branch ที่กำหนดใน
-workflow) หลังบ้าน Supabase — Postgres + RLS + Realtime + Storage + OTP ทางอีเมล
+ขึ้น GitHub Pages ด้วย GitHub Actions (**deploy เมื่อ push เข้า `main`** ตั้งแต่ 23 ธ.ค. 2569
+— เดิมขึ้นจาก `claude/yangai-tao-cwds0x` ซึ่งเลิกใช้แล้ว ห้ามทำงานต่อบน branch นั้น) หลังบ้าน Supabase — Postgres + RLS + Realtime + Storage + OTP ทางอีเมล
 
 - `src/lib/store.tsx` — สถานะทั้งแอปและ action ทุกตัว เขียนลงเครื่องก่อนแล้วค่อย
   ส่งขึ้นคลาวด์ ส่งไม่สำเร็จต้องขึ้นแถบเตือนค้างไว้ ไม่ใช่ toast ที่หายไปเอง
